@@ -10,7 +10,7 @@
 
 ## About me
 
-I have 15+ years of experience building and modernizing enterprise systems. I turn legacy monoliths into modular ASP.NET Core services and cloud-native solutions on Microsoft Azure. I enjoy staying close to the code while leading system design, code reviews and mentoring.
+I have extensive experience of building and modernizing enterprise systems. I turn legacy monoliths into modular ASP.NET Core services and cloud-native solutions on Microsoft Azure. I enjoy staying close to the code while leading system design, code reviews and mentoring.
 
 - 🔭 Currently building **Azure AI and RAG** solutions
 - 🌱 Sharpening distributed systems, caching and SQL Server performance skills
